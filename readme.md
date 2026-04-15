@@ -21,6 +21,6 @@ Installation
 Run Project
 python main.py runserver
 
-echnologies Used
+Technologies Used
 - Python
 - Django
